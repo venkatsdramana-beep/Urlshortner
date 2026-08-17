@@ -1,0 +1,16 @@
+# Python
+orchestrator/venv/
+orchestrator/__pycache__/
+orchestrator/.env
+**/__pycache__/
+*.pyc
+
+# Node
+console/node_modules/
+console/dist/
+
+# Java (in case anyone builds locally before this becomes its own remote)
+url-shortener-service/target/
+
+# OS
+.DS_Store
